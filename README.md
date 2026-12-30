@@ -21,12 +21,6 @@ Dự án thực hành **Nhập môn Hệ thống Cơ sở Dữ liệu Địa kh�
 
 ---
 
-## 👨‍🎓 Thông tin chung
-* **Đơn vị:** Khoa Công nghệ Thông tin — Trường Đại học Mỏ - Địa chất (HUMG)
-* **Học phần:** Nhập môn Hệ thống Cơ sở Dữ liệu Địa không gian
-* **Sinh viên thực hiện:** Thiều Minh Thành (`2321050015`)
-* **Giảng viên hướng dẫn:** ThS. Trần Mai Hương
-
 ---
 
 ## ⚙️ Cơ sở kỹ thuật & Dữ liệu đầu vào
